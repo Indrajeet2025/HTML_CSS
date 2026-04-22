@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        width: 100vw;
+        height: 100vh;
+        background-color: beige;
+        border: 5px solid black;
+      }
+
+      .box {
+        width: 200px;
+        height: 200px;
+        background-color: blue;
+        border-radius: 10px;
+        margin: 10px;
+        position: relative;
+        border: 3px solid yellow;
+
+        /* top: 100px; */
+
+        /*  animation-name: rightmove;
+        animation-duration: 5s;
+        animation-timing-function: linear;
+        animation-iteration-count: 2;
+        animation delay:3s:
+        animation-direction: normal;*/
+        /* animation-fill-mode: forwards; */
+        animation: rightmove 4s linear 3s 2 normal none;
+      }
+
+      @keyframes rightmove {
+        from {
+          top: 0;
+          left: 0;
+        }
+        to {
+          top: 0;
+          left: 1200px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">BOX</div>
+    </div>
+  </body>
+</html>

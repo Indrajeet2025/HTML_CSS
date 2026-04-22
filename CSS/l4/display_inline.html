@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Makes layout responsive on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display and Inline</title>
+
+    <style>
+      /* 
+        .box1 is originally a div (block element)
+        Changing to inline-block allows:
+        ✔ elements to sit side-by-side
+        ✔ still apply width & height
+      */
+      .box1 {
+        background-color: burlywood;
+        height: 200px;
+        width: 200px;
+        margin: 10px;
+
+        /* key property */
+        display: inline-block;
+
+        /*
+          NOTE:
+          inline-block elements may have small spacing issue
+          due to HTML whitespace
+        */
+      }
+
+      /*
+        ID selector overrides class selector (higher specificity)
+        So second box will be blue instead of burlywood
+      */
+      #b2 {
+        background-color: blue;
+      }
+
+      /*
+        This would NOT work properly because:
+        span is inline by default
+        ❌ inline elements ignore width & height
+
+        span {
+          height: 200px;
+          width: 200px;
+        }
+      */
+
+      /*
+        Converting span (inline) → inline-block
+        ✔ now width & height will work
+        ✔ still stays in same line
+      */
+      #id1 {
+        background-color: aqua;
+
+        /* try block vs inline-block */
+        /* display: block; */
+
+        display: inline-block;
+
+        /* display: none; → removes completely */
+
+        height: 200px;
+        width: 200px;
+      }
+
+      #id2 {
+        background-color: yellow;
+
+        /* same behavior as id1 */
+        display: inline-block;
+
+        height: 200px;
+        width: 200px;
+      }
+
+      /*
+        h1 is block by default
+        ✔ takes full width
+        ✔ always starts on new line
+      */
+      h1 {
+        background-color: yellow;
+      }
+
+      /*
+        visibility: hidden
+        ✔ element is NOT visible
+        ✔ BUT space is still reserved
+
+        difference from display: none:
+        - display: none → removes element completely
+        - visibility: hidden → hides only visually
+      */
+      #h12 {
+        /* display: none; */
+        visibility: hidden;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- 
+      These two divs will appear side-by-side
+      because of inline-block
+    -->
+    <div class="box1">Hello1</div>
+    <div class="box1" id="b2">Hello1</div>
+
+    <!-- Normal block element -->
+    <h1>Middle section</h1>
+
+    <!-- 
+      This h1 is hidden but space is still there 
+      (you will see a gap)
+    -->
+    <h1 id="h12">Helloooo</h1>
+
+    <!-- 
+      span converted to inline-block
+      so they behave like small boxes
+    -->
+    <span id="id1">Span1</span>
+    <span id="id2">Span2</span>
+  </body>
+</html>

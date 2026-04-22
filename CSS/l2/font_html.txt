@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Makes page responsive on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Font and Text Properties</title>
+
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- div example -->
+    <div>This is div</div>
+
+    <!-- h1 headings to test font-family, text-transform, text-decoration etc -->
+    <h1>Welcome</h1>
+    <h1>Second</h1>
+
+    <!-- paragraph to test font properties -->
+    <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dicta aliquid
+      vitae perspiciatis, harum neque quidem voluptatum in minus at atque
+      numquam sit magni maiores reiciendis dolore facere quibusdam. Nostrum,
+      assumenda.
+    </p>
+
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officiis,
+      praesentium culpa. Sit sunt quos sint libero. Nostrum, magni. A dicta
+      voluptatem praesentium.
+    </p>
+  </body>
+</html>

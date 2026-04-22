@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+        .common
+        {
+            height: 200px;
+            width: 200px;
+            border: 1px solid black;
+        }
+  
+        #head1
+        {
+           color: yellow;
+        }
+  
+        #head2
+        {
+           color: green;
+        }
+  
+       
+      </style>
+</head>
+<body>
+
+    <!-- emmit ">" use this for nesting tags -->
+    <p><img src="" alt=""></p>
+   
+    <p>
+        <p>
+            <p></p>
+        </p>
+    </p>
+
+    <p>
+        <h1>Heeke</h1>
+    </p>
+
+    <!-- emmit use "+" to get tags aside -->
+
+    <article></article>
+    <section></section>
+
+    <p>helokoko</p>
+
+    <p id="par1"></p>
+
+    <p class="para"></p>
+
+    <!-- p>ul>li*4 -->
+
+    <p>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </p>
+
+    <!-- table>(tr>td*4)*3 -->
+    
+     <table>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+     </table>
+
+     <h1  class="common" id="head1" >Yash Deshmukh</h1>
+     <h1  class="common" id="head2" >Indrajeet Joshi</h1>
+
+
+     <!-- Block and inline elements -->
+ <!-- block elements by default comes in new row -->
+ <p></p>
+ <h1></h1>
+
+ <!-- inline elements comes in row -->
+
+ <h1>Heelo <span style="color:yellow">Ajay</span></h1>
+
+ <div class="container">
+    <section>
+        <ul>
+            <li></li>
+            <li></li>
+            <li></li>
+        </ul>
+    </section>
+ </div>
+
+ <!-- easy way to check is apply bg color -->
+ <div style="background-color: aqua;">This is to check block with aqua color  </div>
+ <div style="background-color: aqua;">This is to check block with aqua color  </div>
+ <span style="background-color: yellow;">this is inline tag</span>
+ <span style="background-color: yellow;">this is inline tag</span>
+
+ <nav>
+    <ul>
+        <li><a href="home">home</a></li>
+        <li><a href="contact">contact</a></li>
+        <li><a href="service">Services</a></li>
+        <li><a href="pricing">pricing</a></li>
+    </ul>
+ </nav>
+
+</body>
+</html>
+

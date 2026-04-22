@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        width: 100vw;
+        height: 100vh;
+        background-color: beige;
+        border: 5px solid black;
+      }
+      .box {
+        width: 350px;
+        height: 80px;
+        background-color: blue;
+        border-radius: 10px;
+        margin: 10px;
+        position: relative;
+        border: 3px solid yellow;
+        /* Connects the element to @keyframes rightMove */
+        animation-name: rightMove;
+        /* Animation completes one cycle in 5 seconds */
+        animation-duration: 5s;
+        /* 
+        Animation repeats forever
+        Other options:
+          1 → runs once
+          3 → runs 3 times    
+        */
+        animation-iteration-count: infinite;
+        /* animation-delay: 1s; */
+        /* animation-timing-function: linear; */
+        /* animation-timing-function: ease-in; */
+        /* animation-timing-function: ease-out; */
+        /* animation-timing-function: cubic-bezier(0.1, 0.7, 1, 1); */
+        /* 
+        animation-timing-function
+        Controls speed curve
+            Value	    Effect
+            linear	   Same speed throughout
+            ease-in	   Slow start
+            ease-out	 Slow end
+            ease-in-out	Slow start & end
+            cubic-bezier()	Custom control
+        
+        */
+        animation-timing-function: linear;
+        /* 
+        Value	              Meaning
+        normal	            Start → End
+        reverse           	End → Start
+        alternate	          Forward then backward
+        alternate-reverse	  Backward then forward
+        */
+        animation-direction: alternate;
+        /* animation-direction: alternate-reverse; */
+
+        /* 
+        Controls style before animation starts
+          Value   	  Meaning
+          none	      Default
+          forwards	  Keeps final state
+          backwards	   Applies first keyframe before start
+          both	        forwards + backwards
+        */
+
+        animation-fill-mode: backwards;
+        /* All in once 
+        @keyframes duration| easing-function|delay|iteration-count|direction|fill-mode|
+        play-state|name*/
+        /* animation: 5s linear 1s infinite alternate none running rightMovement   ; */
+      }
+
+      @keyframes rightMove {
+        from {
+          top: 0;
+          left: 0;
+        }
+        to {
+          top: 0;
+          left: 1200px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box"></div>
+    </div>
+  </body>
+</html>

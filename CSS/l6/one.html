@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlexBox</title>
+    <style>
+      .container {
+        background-color: beige;
+        border: 5px solid brown;
+        margin: 2px;
+        padding: 2px;
+        display: flex;
+        flex-direction: row-reverse;
+        /* flex-direction: column; */
+        /*    flex-wrap: wrap;
+        background-color: beige;
+        border: 5px solid brown;
+        margin: 2px;
+        padding: 2px;
+        display: flex;
+        height: 1200px; */
+        /* basically align items to center with respect to horizontal axis */
+        /* justify-content: center; */
+        /* basically align items to center with respect to cross axis which is by default vertical axis */
+        /* align-items: start;
+        /* justify-content: space-between; */
+        /* justify-content: start;
+        align-content: start; */
+
+        /* flex-wrap: wrap-reverse; */
+      }
+
+      .box {
+        width: 200px;
+        height: 200px;
+        border: 2px solid brown;
+        margin: 2px;
+        padding: 2px;
+        /* display: flex; */
+        /* align-items: center;
+        justify-content: center; */
+        /* align-content: center; */
+      }
+
+      #box1 {
+        background-color: aqua;
+      }
+
+      #box2 {
+        background-color: blue;
+      }
+
+      #box3 {
+        background-color: peru;
+      }
+      #box4 {
+        background-color: burlywood;
+      }
+
+      @media (max-width: 390px) {
+        .container {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box" id="box1"><h1>box1</h1></div>
+      <div class="box" id="box2"><h1>box2</h1></div>
+      <div class="box" id="box3"><h1>box3</h1></div>
+      <div class="box" id="box4"><h1>box4</h1></div>
+    </div>
+  </body>
+</html>

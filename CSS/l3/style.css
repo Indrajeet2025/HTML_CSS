@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+#box1 {
+  background-color: aqua;
+}
+#box2 {
+  background-color: azure;
+}
+
+.box {
+  border: solid 2px brown;
+  height: 200px;
+  width: 200px;
+
+  border-radius: 10px;
+
+  /* PADDING (inside space) */
+  /* top right bottom left (clockwise) */
+  padding: 10px 20px 5px 5px;
+
+  /* padding-top: 20px;
+padding-right: 5px; */
+  /* MARGIN (outside space) */
+  margin: 20px 5px;
+}

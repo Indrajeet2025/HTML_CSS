@@ -1,0 +1,27 @@
+h2 {
+  color: rgb(18, 194, 213);
+}
+
+h1 {
+  color: goldenrod;
+}
+
+/* 
+Selectors : tags,class,id,group
+
+
+*/
+/* p {
+  color: green;
+} */
+
+#para2 {
+  color: brown;
+  font-weight: bolder;
+  font-size: larger;
+  font-family: cursive;
+}
+
+.italic {
+  font-style: italic;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 170px;
+        height: 170px;
+        border: 2px solid black;
+        margin: 1px;
+        /* display: inline-block; */
+        position: relative;
+      }
+
+      #box1 {
+        /* position: relative;
+        top: 49px; */
+        background-color: green;
+        /* z-index: 3; */
+        /* position: relative;
+        top: 50px;*/
+        z-index: 1;
+        top: 0px;
+      }
+      #box2 {
+        /* will hide the element but space will remain as it is*/
+        /* visibility: hidden; */
+        /* visibility: hidden; */
+        /* remove the element as well as space*/
+        /* display: none; */
+        /* display: none; */
+        /* Z-index works only for the ralative,absolute,fixed,sticky positioned element*/
+        /* position: relative; */
+        /* top: 14px; */
+
+        /* z-index: 2; */
+
+        background-color: red;
+        top: -100px;
+        /* position: relative;
+        top: 50px; */
+
+        z-index: 3;
+      }
+      #box3 {
+        background-color: yellow;
+        /* position: relative;
+        top: 50px; */
+        /* position: relative; */
+        /* z-index: 1; */
+        z-index: 2;
+        top: -200px;
+      }
+      #box4 {
+        background-color: blue;
+        /* position: relative; */
+        /* z-index: 0; */
+
+        z-index: 4;
+        top: -300px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box" id="box1"></div>
+    <div class="box" id="box2"></div>
+    <div class="box" id="box3"></div>
+    <div class="box" id="box4"></div>
+  </body>
+</html>

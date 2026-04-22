@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- what is form -> interact with user and used to collect data 
+    eg login form
+        signup form 
+
+        mainly use 2 tags
+
+      <form action=""></form>
+      <label> 
+      <input>
+
+      based on type we can change the input
+      types can be text,checkbox,datepicker,radio button
+
+      each label has for attribute which will be as id of input tag
+
+      you can attach placeholders in input tag
+
+      Assignment make a form for job application
+
+    -->
+
+    <form action="">
+      <fieldset>
+        <legend>Html form dummy</legend>
+
+        <label for="email">Enter email</label>
+        <input type="text" id="email" placeholder="Enter email" />
+        <br />
+        <br />
+        <label for="password">Enter password</label>
+        <input type="password" id="password" placeholder="enter password" />
+        <br />
+        <br />
+
+        <label for="datepicker">Choose date</label>
+        <input type="date" name="" id="datepicker" />
+        <br />
+        <br />
+        <label for="hobbys">Select hobbies :</label>
+        <select name="hobbys" id="hobbys">
+          <option value="cricket">cricket</option>
+          <option value="football">football</option>
+          <option value="batminton">batminton</option>
+          <option value="pickleball">pickleball</option>
+        </select>
+        <br /><br />
+
+        <label for="gender">Enter gender</label>
+        <ul>
+          <li><input type="radio" id="gender" />male</li>
+          <li><input type="radio" id="gender" />female</li>
+          <li><input type="radio" id="gender" />transgender</li>
+        </ul>
+
+        <br /><br />
+
+        <label for="course">select course</label>
+        <ul>
+          <li><input type="checkbox" id="course" />maths</li>
+          <li><input type="checkbox" id="course" />science</li>
+          <li><input type="checkbox" id="course" />english</li>
+        </ul>
+
+        <br />
+        <label for="about">About </label>
+        <br />
+        <textarea
+          name="about"
+          id="about"
+          cols="20"
+          placeholder="enter your details"
+        ></textarea>
+        <br /><br />
+        <label for="resume">Attach resume</label>
+        <br />
+        <input type="file" id="resume" />
+        <br /><br />
+
+        <label for="exp">select exp</label>
+        <input type="number" id="exp" placeholder="select exp" />
+        <br /><br />
+        <button type="submit">Submit</button>
+      </fieldset>
+    </form>
+  </body>
+</html>

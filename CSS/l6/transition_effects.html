@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        height: 400px;
+        width: 400px;
+        background-color: rgb(242, 242, 172);
+        border: 2px solid black;
+        /* transition-property: all;
+        transition-duration: 4s;
+        transition-delay: 1s;
+        transition-timing-function: linear; */
+
+        /* to apply transition we have to use psudo classes */
+        /* to apply transition on all properties use all */
+        /* transition-property: all; */
+        /*  short hand notation
+        property-name|duration|easing function|delay
+        */
+        /* transition: all 4s ease 1s; */
+        transition: width 4s linear 5s, background-color 4s linear 5s;
+        /* transition: all 4s linear 5s, background-color 4s linear 5s; */
+      }
+
+      .box:hover {
+        width: 1200px;
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>

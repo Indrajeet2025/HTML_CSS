@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="./new.css"> -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        width: 100vw;
+      }
+
+      .container {
+        height: 100%;
+        width: 100%;
+        background-color: rgb(59, 57, 57);
+        display: grid;
+        padding: 64px;
+        row-gap: 16px;
+        column-gap: 16px;
+        grid-template-rows: repeat(4, 1fr);
+        grid-template-columns: repeat(3, 1fr);
+        /* grid-template-rows: 100px 100px;
+  grid-template-columns: 100px 100px 100px; */
+        /* grid-template-columns: repeat(1, 1fr);
+  grid-template-rows: repeat(6, 1fr); */
+        color: white;
+      }
+      .items {
+        background-color: rgb(116, 5, 221);
+        border: 5px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .header {
+        grid-column-start: 1;
+        grid-column-end: 4;
+      }
+      .sidebar {
+        grid-row-start: 2;
+        grid-row-end: 4;
+      }
+      .footer {
+        grid-column-start: 1;
+        grid-column-end: 4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="items header">Header</div>
+      <div class="items sidebar">Sidebar</div>
+      <div class="items Content1">Content1</div>
+      <div class="items Content2">Content2</div>
+      <div class="items Content3">Content3</div>
+      <div class="items Content3">Content4</div>
+      <!-- <div class="items Content3">Content4</div>
+      <div class="items Content3">Content4</div>
+      <div class="items Content3">Content4</div> -->
+      <div class="items footer">Footer</div>
+    </div>
+  </body>
+</html>

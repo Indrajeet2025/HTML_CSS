@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* Apply border to all divs (just for visualization) */
+      div {
+        border: 1px solid black;
+      }
+
+      /* Common styling for all images */
+      img {
+        margin-left: 10px; /* small spacing from left */
+        height: 200px;
+        width: 200px;
+      }
+
+      /* -------------------------------
+         RELATIVE POSITIONING
+         -------------------------------
+         - Element stays in normal flow
+         - Original space is preserved
+         - Moves visually from its original position
+      */
+      .img2 {
+        position: relative;
+
+        /* Moves DOWN by 100px from original position */
+        top: 100px;
+
+        /* Moves LEFT by 100px (right shifts element left) */
+        right: 100px;
+
+        /* IMPORTANT:
+           Even after moving, its original space is still occupied
+           → This can affect layout of other elements
+        */
+      }
+
+      /* -------------------------------
+         PARENT CONTAINER
+         -------------------------------
+         - position: relative does NOT move it
+         - Used as reference for absolute children
+      */
+      .container {
+        position: relative;
+        height: 1200px; /* Gives scrollable height for sticky to work */
+      }
+
+      /* -------------------------------
+         FIXED POSITIONING
+         -------------------------------
+         - Positioned relative to viewport (screen)
+         - Does NOT move on scroll
+         - Removed from normal flow
+      */
+      .img4 {
+        position: fixed;
+
+        /* IMPORTANT:
+           Without top/left, it stays at default position
+           (may look like not working properly)
+        */
+
+        /* Try adding this for clarity:
+           top: 20px;
+           right: 20px;
+        */
+      }
+
+      /* -------------------------------
+         STICKY POSITIONING
+         -------------------------------
+         - Hybrid of relative + fixed
+         - Behaves like relative initially
+         - Becomes fixed when scroll reaches threshold
+      */
+      .img3 {
+        position: sticky;
+
+        /* Sticks when it reaches 100px from top */
+        top: 100px;
+
+        /* IMPORTANT:
+           Sticky depends on:
+           - Scroll
+           - Parent height
+           - Layout flow
+        */
+      }
+
+      /* Extra content to enable scrolling */
+      .box {
+        background-color: aqua;
+        height: 5000px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+      CONTAINER (Parent)
+      - Holds all images
+      - Acts as reference for positioning (if needed)
+    -->
+    <div class="container">
+      <!-- Normal flow element -->
+      <img src="https://picsum.photos/200/300" alt="" class="img1" />
+
+      <!-- Relative → shifts but keeps space -->
+      <img src="https://picsum.photos/200/300" alt="" class="img2" />
+
+      <!-- Sticky → scroll-aware -->
+      <img src="https://picsum.photos/200/300" alt="" class="img3" />
+
+      <!-- Fixed → attached to viewport -->
+      <img src="https://picsum.photos/200/300" alt="" class="img4" />
+    </div>
+
+    <!-- Large box to allow scrolling -->
+    <div class="box"></div>
+  </body>
+</html>

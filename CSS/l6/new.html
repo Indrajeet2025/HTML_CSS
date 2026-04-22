@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        /* position: absolute; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100vw;
+        height: 100vh;
+        left: 200px;
+        background-color: beige;
+        border: 1px solid black;
+        /* overflow: hidden; */
+      }
+      .box {
+        /* position: relative; */
+        height: 200px;
+        width: 300px;
+        background-color: burlywood;
+        border: 1px solid brown;
+        /* animation-name: rightMove;
+        animation-duration: 4s;
+        animation-timing-function: linear;
+        animation-iteration-count: 2; */
+        /* animation-direction: normal; */
+
+        /* animation: rightMove 4s ease-out normal infinite; */
+        transition: 2s linear 5s;
+      }
+
+      /* @keyframes rightMove {
+        from {
+          top: 0;
+          left: 0;
+        }
+        to {
+          top: 0;
+          left: 900px;
+        }
+      } */
+
+      .box:hover {
+        /* transform: rotate(45deg); */
+        /* transform: rotate(-45deg); */
+        /* transform: scale(2); */
+        /* transform: skew(45deg); */
+        /* transform: translate(500px, 500px); */
+        /* transform: rotate(45deg) scale(2); */
+        width: 600px;
+        height: 400px;
+        background-color: blue;
+        transform: rotate(45deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">Box</div>
+      <!-- <div class="box">Box</div> -->
+    </div>
+  </body>
+</html>

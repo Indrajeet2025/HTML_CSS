@@ -1,0 +1,95 @@
+/* -------------------- PARAGRAPH STYLING -------------------- */
+p {
+  /* Sets size of text */
+  font-size: 20px;
+
+  /* Makes text italic */
+  font-style: italic;
+
+  /* Font stack:
+     First browser tries Arial
+     If Arial is not available -> Helvetica
+     If Helvetica is not available -> any sans-serif font */
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Controls thickness of text
+     300 means light font weight */
+  font-weight: 300;
+
+  /* Space between lines
+     2 means 2 times the font-size */
+  line-height: 2;
+
+  /* Text color */
+  color: brown;
+}
+
+/* -------------------- DIV STYLING -------------------- */
+div {
+  /* Font size of div text */
+  font-size: 20px;
+}
+
+/* -------------------- H1 STYLING -------------------- */
+h1 {
+  /* 2em means size is 2 times the parent element's font-size
+     If parent size is 20px, h1 becomes about 40px */
+  font-size: 2em;
+
+  /* Try a cursive style
+     Browser will use a cursive font available in system */
+  font-family: cursive;
+
+  /* normal means not bold
+     default h1 is usually bold, but here we are making it normal */
+  font-weight: normal;
+
+  /* Text color */
+  color: green;
+
+  /* Background behind text */
+  background-color: yellow;
+
+  /* Converts text into uppercase */
+  text-transform: uppercase;
+
+  /* Correct way:
+     dotted alone does not work
+     We must specify line also, like underline */
+  text-decoration: underline dotted;
+}
+
+/* -------------------- EXTRA NOTES -------------------- */
+/*
+1. Why text-decoration: dotted; did not work?
+   Because dotted is only a style, not the line itself.
+   Correct:
+   text-decoration: underline dotted;
+
+2. Why font-family: cursive may look like not working?
+   Because cursive is a generic font family.
+   Browser uses any available cursive font from the system.
+   Sometimes the difference is small.
+
+3. Better option:
+   font-family: "Brush Script MT", cursive;
+
+4. Common font-family categories:
+   serif
+   sans-serif
+   monospace
+   cursive
+   fantasy
+
+5. Difference between color and background-color:
+   color -> text color
+   background-color -> background behind text
+
+6. Difference between px and em:
+   px -> fixed size
+   em -> relative to parent size
+
+7. Difference between font-style and font-weight:
+   font-style -> italic/normal
+   font-weight -> bold/light/thickness
+*/

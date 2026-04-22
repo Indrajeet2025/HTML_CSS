@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Float and Clear and Overflow</title>
+    <style>
+      /* img {
+        float: right;
+        /* float: left; */
+      /* margin: 2px; */
+      /* }  */
+      #img1 {
+        float: right;
+      }
+      #img2 {
+        float: right;
+        height: 250px;
+        width: 300px;
+        clear: right;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 
+    float is used for positioning.
+    -->
+    <div class="container">
+      <img id="img1" src="https://picsum.photos/250/300" alt="" />
+      <img id="img2" src="./download.jpeg" alt="" />
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias possimus
+        rem fugit repudiandae sed tenetur exercitationem illum quo ipsa dolore
+        recusandae nostrum similique aperiam animi optio architecto beatae vel
+        sit voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum dolor, sit amet consectetur adipisicing elit. Alias possimus rem
+        fugit repudiandae sed tenetur exercitationem illum quo ipsa dolore
+        recusandae nostrum similique aperiam animi optio architecto beatae vel
+        sit voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum, dolor sit amet consectetur adipisicing elit. Velit iusto beatae
+        aliquid quasi nostrum ab ullam libero qui numquam labore! Lorem ipsum
+        dolor, sit amet consectetur adipisicing elit. Alias possimus rem fugit
+        repudiandae sed tenetur exercitationem illum quo ipsa dolore recusandae
+        nostrum similique aperiam animi optio architecto beatae vel sit
+        voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum dolor, sit amet consectetur adipisicing elit. Alias possimus rem
+        fugit repudiandae sed tenetur exercitationem illum quo ipsa dolore
+        recusandae nostrum similique aperiam animi optio architecto beatae vel
+        sit voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum, dolor sit amet consectetur adipisicing elit. Velit iusto beatae
+        aliquid quasi nostrum ab ullam libero qui numquam labore! Lorem ipsum
+        dolor, sit amet consectetur adipisicing elit. Alias possimus rem fugit
+        repudiandae sed tenetur exercitationem illum quo ipsa dolore recusandae
+        nostrum similique aperiam animi optio architecto beatae vel sit
+        voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum dolor, sit amet consectetur adipisicing elit. Alias possimus rem
+        fugit repudiandae sed tenetur exercitationem illum quo ipsa dolore
+        recusandae nostrum similique aperiam animi optio architecto beatae vel
+        sit voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum, dolor sit amet consectetur adipisicing elit. Velit iusto beatae
+        aliquid quasi nostrum ab ullam libero qui numquam labore! Lorem ipsum
+        dolor, sit amet consectetur adipisicing elit. Alias possimus rem fugit
+        repudiandae sed tenetur exercitationem illum quo ipsa dolore recusandae
+        nostrum similique aperiam animi optio architecto beatae vel sit
+        voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum dolor, sit amet consectetur adipisicing elit. Alias possimus rem
+        fugit repudiandae sed tenetur exercitationem illum quo ipsa dolore
+        recusandae nostrum similique aperiam animi optio architecto beatae vel
+        sit voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum, dolor sit amet consectetur adipisicing elit. Velit iusto beatae
+        aliquid quasi nostrum ab ullam libero qui numquam labore! Lorem ipsum
+        dolor, sit amet consectetur adipisicing elit. Alias possimus rem fugit
+        repudiandae sed tenetur exercitationem illum quo ipsa dolore recusandae
+        nostrum similique aperiam animi optio architecto beatae vel sit
+        voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum dolor, sit amet consectetur adipisicing elit. Alias possimus rem
+        fugit repudiandae sed tenetur exercitationem illum quo ipsa dolore
+        recusandae nostrum similique aperiam animi optio architecto beatae vel
+        sit voluptatem, officiis, quia deleniti reprehenderit atque! Esse, alias
+        possimus. Ratione quia harum dolor fugiat incidunt vel repellat?
+        Sapiente, incidunt doloribus! Lorem ipsum dolor, sit amet consectetur
+        adipisicing elit. Alias possimus rem fugit repudiandae sed tenetur
+        exercitationem illum quo ipsa dolore recusandae nostrum similique
+        aperiam animi optio architecto beatae vel sit voluptatem, officiis, quia
+        deleniti reprehenderit atque! Esse, alias possimus. Ratione quia harum
+        dolor fugiat incidunt vel repellat? Sapiente, incidunt doloribus! Lorem
+        ipsum, dolor sit amet consectetur adipisicing elit. Velit iusto beatae
+        aliquid quasi nostrum ab ullam libero qui numquam labore!
+      </p>
+      <!-- <img id="img2" src="https://picsum.photos/250/300" alt="" />
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea omnis optio
+        repellat quibusdam facere praesentium, totam eligendi? Maxime repellat
+        vitae saepe. Iste temporibus asperiores mollitia voluptatum, deleniti,
+        illo recusandae laudantium labore similique nulla odit tempore modi unde
+        eligendi sed adipisci doloribus libero dignissimos laborum architecto
+        nemo. Cumque suscipit, quis inventore incidunt consectetur accusantium,
+        iste magnam tempore repellendus quas possimus repellat a pariatur iure
+        expedita. Unde ex eaque animi inventore nesciunt incidunt. Qui quidem
+        ratione quae, officia sint delectus provident quis. Nam, nisi ducimus.
+        Nostrum quisquam tempora consequuntur commodi unde! Perferendis
+        explicabo accusamus velit nulla repudiandae perspiciatis tenetur veniam,
+        ad nihil, temporibus ipsam! Similique quos aliquid maiores! Voluptas
+        officia ullam voluptatem accusamus. Dolorum repellat atque nesciunt
+        eius, velit officiis eum optio ut ex recusandae assumenda iusto
+        perferendis dolor alias autem quod enim ducimus quis eligendi, minus
+        consequuntur, perspiciatis tempore! Ratione nostrum doloremque deleniti
+        ducimus est corrupti illum laudantium voluptatum sapiente iusto autem
+        vel sed soluta reiciendis sunt, totam libero animi ipsa! Sed laboriosam
+        eligendi nesciunt adipisci cumque neque quo nostrum atque quia unde,
+        ipsam iure accusamus libero ullam a aliquid! Doloremque quis eveniet
+        officiis provident deleniti iste autem, magnam possimus totam nostrum
+        obcaecati eos saepe cupiditate, voluptatem numquam quasi aut debitis?
+      </p> -->
+    </div>
+  </body>
+</html>

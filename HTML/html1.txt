@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<!-- Defines document type → HTML5 -->
+
+<html lang="en">
+  <!-- Root element of webpage -->
+
+  <head>
+    <!-- Head section → contains metadata (not visible on page) -->
+
+    <meta charset="UTF-8" />
+    <!-- Character encoding (supports all languages) -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes website responsive on mobile -->
+
+    <title>Vinay Webpage</title>
+    <!-- Title shown in browser tab -->
+  </head>
+
+  <body>
+    <!-- Body → visible content -->
+
+    <!-- Heading tags (h1 to h6 → decreasing size) -->
+    <h1 style="color: red">Vinay First Page</h1>
+    <!-- Inline CSS used -->
+
+    <h2>Hello World!!</h2>
+    <h3>Hello World!!</h3>
+    <h4>Hello World!!</h4>
+    <h5>Hello World!!</h5>
+    <h6>Hello Vinay Rahane</h6>
+
+    <!-- Paragraph with formatting -->
+    <p>
+      Lorem <b>ipsum</b> ipsum dolor sit amet consectetur adipisicing elit.
+      <!-- <b> → bold (visual only) -->
+      Earum in sunt non maiores quas atque dolorem nam voluptatum repellendus
+      quam?
+    </p>
+
+    <!-- Anchor tag (link) -->
+    <a href="https://www.google.com">Click here</a>
+    <!-- href → destination URL -->
+
+    <!-- Unordered list (square bullets using CSS) -->
+    <ul style="list-style-type: square">
+      <li>Maggi</li>
+      <li>Lays</li>
+      <li>chips</li>
+    </ul>
+
+    <!-- Ordered list (Roman numbers) -->
+    <ol type="I">
+      <li>Maggi</li>
+      <li>Chips</li>
+      <li>Lays</li>
+    </ol>
+
+    <!-- Table with border -->
+    <table style="border: 2px solid black">
+      <!-- Table structure: tr = row, td = data -->
+
+      <!-- Commented old table -->
+      <!-- Good practice: use <th> for headings -->
+
+      <tr>
+        <td style="border: 1px solid red">1dew</td>
+        <td style="border: 1px solid red">2ede</td>
+        <td style="border: 1px solid red">3de</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid red">4de</td>
+        <td style="border: 1px solid red">5de</td>
+        <td style="border: 1px solid red">6de</td>
+      </tr>
+      <tr>
+        <td style="border: 1px solid red">7ed</td>
+        <td style="border: 1px solid red">8cde</td>
+        <td style="border: 1px solid red">9de</td>
+      </tr>
+    </table>
+
+    <!-- Image tag -->
+    <img src="./Html1/Logo.png" alt="vLogo" height="200px" width="200px" />
+    <!-- src → path, alt → fallback text, height/width → size -->
+
+    <!-- Paragraph with multiple formatting tags -->
+    <p>
+      H<sub>2</sub>O
+      <!-- sub → subscript -->
+
+      10<sup>2</sup>
+      <!-- sup → superscript -->
+
+      Lorem <b>ipsum</b> dolor <strong>sit</strong> amet
+      <!-- strong → important (semantic) -->
+
+      <i>consectetur</i>
+      <!-- italic (visual) -->
+
+      adipisicing elit <mark>Optio</mark>
+      <!-- mark → highlight -->
+
+      , <em>impedit</em>
+      <!-- em → emphasis (semantic italic) -->
+
+      odit dolore assumenda fugit, ex <u>iusto</u>
+      <!-- underline -->
+
+      debitis adipisci <del>pariatur</del>
+      <!-- deleted content -->
+
+      soluta ullam velit accusantium quo nesciunt quidem,
+      <s>doloremque</s>
+      <!-- strike (visual) -->
+
+      iste possimus maxime sequi fugiat? Fugit doloribus voluptate debitis est
+      laudantium ipsam cum repellendus, magnam non a doloremque autem,
+      voluptatem aperiam, corrupti rem!
+    </p>
+
+    <!-- Line break -->
+    <p>
+      rji5jj5iji5jt5 <br />
+      <!-- <br> → moves to next line -->
+      jfoj5ojoj5o
+    </p>
+
+    <p>jo jeojd oejoje jdoejojdjed</p>
+
+    <!-- Preformatted text -->
+    <pre>
+      jo
+      jeojd
+      oejoje
+      jdoejojdjed
+    </pre>
+    <!-- preserves spacing and line breaks exactly -->
+  </body>
+</html>

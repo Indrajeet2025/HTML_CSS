@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Query</title>
+    <style>
+      .box {
+        height: 400px;
+        width: 400px;
+        background-color: aqua;
+      }
+      /* mobile view */
+      @media (max-width: 390px) {
+        .box {
+          background-color: green;
+          height: 200px;
+          width: 200px;
+        }
+      }
+      /* tablet view */
+      @media (min-width: 391px) and (max-width: 768px) {
+        .box {
+          background-color: yellow;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">Hello</div>
+  </body>
+</html>
